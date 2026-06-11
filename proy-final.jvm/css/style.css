@@ -1,0 +1,20 @@
+.titulo{
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+ justify-content: center;
+  gap: 10px;
+}
+#tituloo{
+     height:200px ;
+     width:100%;
+}
+.oficialinicio{
+    display: flex;
+  flex-direction: center;
+  align-items: center;
+ justify-content: center;
+  gap: 10px;
+   height: 500px ;
+     width:100%;
+}
